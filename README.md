@@ -26,15 +26,15 @@ para diagnosticar el incidente. Agent Skills que codifican procesos completos de
 conectando SonarQube al código para verificar los estándares de calidad.
 
 **Plataforma de operación para manufactura** (consultoría por proyectos)
-Plataforma de reportes en .NET 10 y Blazor Server integrada al ERP Brilo, con siete módulos que
+Plataforma de reportes en .NET 10 y Blazor Server integrada al ERP del cliente, con siete módulos que
 automatizan procesos que antes se hacían a mano en Excel, en El Salvador y Costa Rica. Incluye
 un consolidado de ventas multipaís que cuadra al centavo con el reporte oficial y una auditoría
 de cierres de caja que detecta movimientos sospechosos como control antifraude.
 
 **Facturación electrónica**
 Middleware de DTE en NestJS que unifica la emisión de documentos tributarios electrónicos de
-El Salvador en un solo servicio. Más de dos años en producción, en uso por Acatha y
-ADIS Ingenieros. También un ERP/POS multi-tenant con firmador criptográfico propio dentro del
+El Salvador en un solo servicio. Más de dos años en producción, emitiendo documentos para
+clientes reales. También un ERP/POS multi-tenant con firmador criptográfico propio dentro del
 backend .NET, sin depender de servicios de terceros.
 
 ---
