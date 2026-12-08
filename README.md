@@ -12,7 +12,7 @@ tanto como el código, y últimamente paso bastante tiempo haciendo que los agen
 
 ## En qué trabajo
 
-**Core bancario — Hypernova Labs (Panamá, remoto)**
+**Core bancario y medios de pago**
 Tarjetas de crédito, prepago y de circuito cerrado para una financiera líder en Panamá, en
 C#/.NET y SQL Server. Desarrollé el motor de decisión crediticia: políticas de riesgo y un
 modelo de regresión logística sobre la huella digital del cliente que aprueba o rechaza
@@ -25,7 +25,7 @@ tickets entrantes, los contrastan contra casos documentados y consultan los logs
 para diagnosticar el incidente. Agent Skills que codifican procesos completos del equipo, y MCP
 conectando SonarQube al código para verificar los estándares de calidad.
 
-**Plataforma de operación — Industrias Mercar (consultoría por proyectos)**
+**Plataforma de operación para manufactura** (consultoría por proyectos)
 Plataforma de reportes en .NET 10 y Blazor Server integrada al ERP Brilo, con siete módulos que
 automatizan procesos que antes se hacían a mano en Excel, en El Salvador y Costa Rica. Incluye
 un consolidado de ventas multipaís que cuadra al centavo con el reporte oficial y una auditoría
